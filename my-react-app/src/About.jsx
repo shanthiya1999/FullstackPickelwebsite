@@ -6,7 +6,7 @@ function About() {
     <div className="page-container">
       <div className="form-card" style={{ maxWidth: '900px' }}>
         <h1 style={{ color: 'var(--accent)', marginBottom: '10px', fontSize: '2.5rem' }}>🥒 Our Story</h1>
-        <p style={{ color: 'var(--text)', fontSize: '1.1rem', marginBottom: '40px' }}>Preserving heritage, one jar at a time.</p>
+        <p style={{ color: 'var(--text)', fontSize: '1.1rem', marginBottom: '40px' }}>Preserving heritage</p>
         
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '40px', alignItems: 'center' }}>
           <div>
