@@ -42,7 +42,7 @@ function Navbar() {
       </Link>
       
       <div className="navbar-links">
-        <Link to="/" className={`nav-link ${isActive('/')}`}>🏠 Home</Link>
+        <Link to="/" className={`nav-link ${isActive('/')}`}>🏠 MyHome</Link>
         <Link to="/pickles" className={`nav-link ${isActive('/pickles')}`}>🌶️ Products</Link>
         <Link to="/about" className={`nav-link ${isActive('/about')}`}>ℹ️ About</Link>
 
